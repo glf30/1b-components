@@ -71,7 +71,6 @@ Let's create components for the Header, Sidebar, and Main content areas inside a
 21. Name the component `Header`.
 
 ```jsx
-import React from 'react';
 
 function Header() {
     return (  );
@@ -116,8 +115,6 @@ export default Header;
 26. Name the component Sidebar.
 
 ```jsx
-import React from 'react';
-
 function Sidebar(){
   return (
 
@@ -172,8 +169,6 @@ export default Sidebar;
 30. Name the component Main.
 
 ```jsx
-import React from 'react';
-
 function Main() {
   return (
 
